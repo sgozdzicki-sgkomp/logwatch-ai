@@ -1,5 +1,7 @@
-# LogWatch AI
-
+# LogWatch AI 
+<p align="left">
+  <img src="assets/mascot.png" alt="logwatch-ai mascot" width="220" />
+</p>
 A long-running service that reads logs from Elasticsearch, filters out noise with cheap local rules,
 asks an [Ollama](https://ollama.com) model to judge only the *new log patterns*, and notifies you on
 **Discord only when something serious is going on**. The filters teach themselves from the model's
